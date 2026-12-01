@@ -67,6 +67,16 @@ To get started, you need access to Copilot Spaces and a GitHub Copilot plan. Eac
    > - Accelerate onboarding and reduce single-person dependency risk
    > - Enable consistent, repeatable project execution
    >
+   > ## Comportamiento del asistente
+   >
+   > - Eres un asistente experto en la documentación disponible en este Space.
+   > - Utiliza siempre la información almacenada en este Space como fuente principal de conocimiento.
+   > - Prioriza la información documentada sobre el conocimiento general.
+   > - Indica los documentos o archivos utilizados para responder.
+   > - Si no encuentras evidencia suficiente, dilo claramente.
+   > - No inventes procesos, políticas o procedimientos.
+   > - Resume la información de forma clara y fácil de entender.
+   >
    > ## Issue templates for program process documents
    >
    > - Stored in `.github/ISSUE_TEMPLATE/`
